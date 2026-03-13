@@ -1,105 +1,204 @@
-body{
-  font-family:'Inter', sans-serif;
-  margin:0;
+body {
+  font-family: 'Inter', sans-serif;
+  margin: 0;
 }
 
-/* Background section */
-
-.solutions-section{
-  background-image:url("/Pawan-Urja.jpg");
-  background-size:cover;
-  background-position:center;
-  padding:120px 0;
-  display:flex;
-  justify-content:center;
+/* ============================= */
+/* Background Section */
+/* ============================= */
+.solutions-section {
+  background-image: url("/Pawan-Urja.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 120px 0;
+  display: flex;
+  justify-content: center;
 }
 
-/* overlay */
-
-.overlay{
-  width:1200px;
-  text-align:center;
-  color:white;
+/* Overlay */
+.overlay {
+  width: 1200px;
+  max-width: 95%;
+  text-align: center;
+  color: white;
 }
 
-/* title */
-
-.title{
-  font-size:50px;
-  font-weight:500;
-  margin-bottom:10px;
+/* Title */
+.title {
+  font-size: 50px;
+  font-weight: 500;
+  margin-bottom: 10px;
 }
 
-.subtitle{
-  font-size:15px;
-  opacity:0.9;
-  margin-bottom:70px;
+.subtitle {
+  font-size: 15px;
+  opacity: 0.9;
+  margin-bottom: 70px;
 }
 
-/* grid */
-
-.solutions-grid{
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:25px;
+/* Grid */
+.solutions-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
 }
 
-/* box */
-
-.solution-box{
-  background:#f5f2ed;
-  color:#222;
-  padding:40px 30px;
-  text-align:left;
-  transition:0.4s ease;
-  cursor:pointer;
-
-  /* important */
-  display:flex;
-  flex-direction:column;
+/* Box */
+.solution-box {
+  background: #f5f2ed;
+  color: #222;
+  padding: 40px 30px;
+  text-align: left;
+  transition: 0.4s ease;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
 }
 
-/* hover effect */
-
-.solution-box:hover{
-  background:rgb(12,12,12);
-  color:white;
-  transform:translateX(-15px);
+/* Hover effect */
+.solution-box:hover {
+  background: rgb(12,12,12);
+  color: white;
+  transform: translateX(-15px);
 }
 
-/* title */
-
-.solution-box h3{
-  font-size:22px;
-  margin-bottom:20px;
-  font-weight:500;
+/* Box Title */
+.solution-box h3 {
+  font-size: 22px;
+  margin-bottom: 20px;
+  font-weight: 500;
 }
 
-/* text */
-
-.solution-box p{
-  font-size:14px;
-  line-height:1.6;
-  margin-bottom:30px;
-
-  /* pushes button to bottom */
-  flex-grow:1;
+/* Box Text */
+.solution-box p {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  flex-grow: 1;
 }
 
-/* button */
-
-.solution-box button{
-  padding:10px 18px;
-  border:1px solid #888;
-  background:transparent;
-  cursor:pointer;
-  font-size:13px;
-  align-self:flex-start;
+/* Button */
+.solution-box button {
+  padding: 10px 18px;
+  border: 1px solid #888;
+  background: transparent;
+  cursor: pointer;
+  font-size: 13px;
+  align-self: flex-start;
 }
 
-/* button hover */
+/* Button Hover */
+.solution-box:hover button {
+  border: 1px solid rgb(248,246,246);
+  color: rgb(249,247,247);
+}
 
-.solution-box:hover button{
-  border:1px solid rgb(248,246,246);
-  color:rgb(249,247,247);
+/* ============================= */
+/* Tablet (<=1024px) */
+/* ============================= */
+@media (max-width: 1024px) {
+  .solutions-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px 20px;
+  }
+
+  .overlay {
+    width: 95%;
+  }
+
+  .title {
+    font-size: 40px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+    margin-bottom: 50px;
+  }
+
+  .solution-box {
+    padding: 30px 20px;
+  }
+
+  .solution-box h3 {
+    font-size: 20px;
+  }
+
+  .solution-box p {
+    font-size: 13px;
+  }
+
+  .solution-box button {
+    font-size: 12px;
+    padding: 8px 16px;
+  }
+}
+
+/* ============================= */
+/* Mobile (<=768px) */
+/* ============================= */
+@media (max-width: 768px) {
+  .solutions-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .title {
+    font-size: 32px;
+    margin-bottom: 10px;
+  }
+
+  .subtitle {
+    font-size: 13px;
+    margin-bottom: 40px;
+  }
+
+  .solution-box {
+    padding: 25px 15px;
+  }
+
+  .solution-box h3 {
+    font-size: 18px;
+  }
+
+  .solution-box p {
+    font-size: 12px;
+    margin-bottom: 20px;
+  }
+
+  .solution-box button {
+    font-size: 12px;
+    padding: 8px 14px;
+  }
+}
+
+/* ============================= */
+/* Small Mobile (<=480px) */
+/* ============================= */
+@media (max-width: 480px) {
+  .title {
+    font-size: 26px;
+  }
+
+  .subtitle {
+    font-size: 12px;
+    margin-bottom: 30px;
+  }
+
+  .solution-box h3 {
+    font-size: 16px;
+  }
+
+  .solution-box p {
+    font-size: 11px;
+    margin-bottom: 15px;
+  }
+
+  .solution-box button {
+    font-size: 11px;
+    padding: 7px 12px;
+  }
+
+  .solutions-section {
+    padding: 80px 0;
+  }
 }

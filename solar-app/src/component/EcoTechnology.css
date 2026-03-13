@@ -1,3 +1,5 @@
+/* SECTION */
+
 .eco-section{
   width:100%;
   min-height:80vh;
@@ -8,29 +10,83 @@
   padding:80px 40px;
 }
 
+/* CONTAINER */
+
 .eco-container{
   width:1200px;
+  max-width:95%;
   display:flex;
-  align-items:center;
   justify-content:space-between;
-  position:relative;
+  align-items:center;
 }
 
-.eco-left{
+/* LEFT + RIGHT */
+
+.eco-left,
+.eco-right{
   width:40%;
 }
 
+.eco-right{
+  text-align:right;
+}
+
+/* TITLE */
+
 .eco-left h2{
   font-size:32px;
-  font-weight:500;
   margin-bottom:40px;
 }
+
+/* NUMBER SLIDER */
+
+.eco-slider{
+  height:90px;
+  overflow:hidden;
+  margin:20px 0;
+}
+
+/* TRACK */
+
+.eco-track{
+  display:flex;
+  flex-direction:column;
+  animation:ecoScroll 3s linear infinite;
+}
+
+/* NUMBERS */
 
 .eco-number{
   font-size:80px;
   font-weight:500;
-  margin:20px 0;
+  height:90px;
+  display:flex;
+  align-items:center;
 }
+
+/* ANIMATION */
+
+@keyframes ecoScroll{
+
+  0%{
+    transform:translateY(0);
+  }
+
+  33%{
+    transform:translateY(-90px);
+  }
+
+  66%{
+    transform:translateY(-180px);
+  }
+
+  100%{
+    transform:translateY(0);
+  }
+
+}
+
+/* TEXT */
 
 .eco-left h3,
 .eco-right h3{
@@ -40,21 +96,17 @@
 
 .eco-left p,
 .eco-right p{
-  color:#555;
   font-size:14px;
+  color:#555;
   line-height:1.6;
 }
 
-.eco-right{
-  width:40%;
-  text-align:right;
+.eco-description{
+  margin-bottom:40px;
+  color:#777;
 }
 
-.eco-description{
-  font-size:14px;
-  color:#777;
-  margin-bottom:40px;
-}
+/* DIVIDER */
 
 .eco-divider{
   width:1px;
@@ -72,4 +124,62 @@
   top:50%;
   left:-15px;
   transform:translateY(-50%);
+}
+
+/* ================= */
+/* MOBILE */
+/* ================= */
+
+@media(max-width:900px){
+
+  .eco-container{
+    flex-direction:column;
+    gap:40px;
+  }
+
+  .eco-left,
+  .eco-right{
+    width:100%;
+    text-align:center;
+  }
+
+  .eco-number{
+    font-size:50px;
+    justify-content:center;
+  }
+
+  .eco-slider{
+    height:70px;
+  }
+
+  .eco-track{
+    animation:ecoScrollMobile 3s linear infinite;
+  }
+
+  .eco-divider{
+    display:none;
+  }
+
+}
+
+/* MOBILE SCROLL HEIGHT */
+
+@keyframes ecoScrollMobile{
+
+  0%{
+    transform:translateY(0);
+  }
+
+  33%{
+    transform:translateY(-70px);
+  }
+
+  66%{
+    transform:translateY(-140px);
+  }
+
+  100%{
+    transform:translateY(0);
+  }
+
 }

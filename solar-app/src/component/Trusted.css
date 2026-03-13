@@ -1,86 +1,130 @@
-.trusted-section{
-  width:100%;
-  padding:80px 8%;
-  background:#1f1f1f;
-  font-family:Arial, Helvetica, sans-serif;
-  overflow:hidden;
+.trusted-section {
+  width: 100%;
+  padding: 80px 8%;
+  background: #1f1f1f;
+  font-family: Arial, Helvetica, sans-serif;
+  overflow: hidden;
 }
 
-.trusted-container{
-  max-width:1200px;
-  margin:auto;
-  text-align:center;
+.trusted-container {
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
 }
 
-.trusted-title{
-  font-size:34px;
-  color:white;
-  margin-bottom:50px;
-  font-weight:500;
+.trusted-title {
+  font-size: 34px;
+  color: white;
+  margin-bottom: 50px;
+  font-weight: 500;
 }
 
 /* MARQUEE CONTAINER */
-
-.brand-marquee{
-  overflow:hidden;
-  width:100%;
+.brand-marquee {
+  overflow: hidden;
+  width: 100%;
 }
 
 /* TRACK */
-
-.brand-track{
-  display:flex;
-  gap:25px;
-  width:max-content;
-  animation:marquee 15s linear infinite;
+.brand-track {
+  display: flex;
+  gap: 25px;
+  width: max-content;
+  animation: marquee 15s linear infinite;
 }
 
 /* BRAND CARD */
-
-.brand-card{
-  background:#2b2b2b;
-  color:#dcdcdc;
-  padding:22px 40px;
-  border-radius:6px;
-  font-size:18px;
-  font-weight:500;
-  min-width:160px;
-  transition:0.3s;
+.brand-card {
+  background: #2b2b2b;
+  color: #dcdcdc;
+  padding: 22px 40px;
+  border-radius: 6px;
+  font-size: 18px;
+  font-weight: 500;
+  min-width: 160px;
+  text-align: center;
+  transition: 0.3s;
 }
 
 /* HOVER */
-
-.brand-card:hover{
-  background:#3a3a3a;
-  transform:translateY(-5px);
+.brand-card:hover {
+  background: #3a3a3a;
+  transform: translateY(-5px);
 }
 
 /* RIGHT → LEFT ANIMATION */
-
 @keyframes marquee {
-
-  0%{
-    transform:translateX(0);
+  0% {
+    transform: translateX(0);
   }
-
-  100%{
-    transform:translateX(-50%);
+  100% {
+    transform: translateX(-50%);
   }
-
 }
 
-/* RESPONSIVE */
-
-@media(max-width:900px){
-
-  .brand-track{
-    gap:15px;
+/* ============================= */
+/* Tablet (<=1024px) */
+/* ============================= */
+@media (max-width: 1024px) {
+  .trusted-title {
+    font-size: 28px;
   }
 
-  .brand-card{
-    min-width:120px;
-    padding:18px 25px;
-    font-size:16px;
+  .brand-track {
+    gap: 20px;
   }
 
+  .brand-card {
+    min-width: 140px;
+    padding: 20px 30px;
+    font-size: 16px;
+  }
+}
+
+/* ============================= */
+/* Mobile (<=768px) */
+/* ============================= */
+@media (max-width: 768px) {
+  .trusted-section {
+    padding: 60px 5%;
+  }
+
+  .trusted-title {
+    font-size: 24px;
+    margin-bottom: 40px;
+  }
+
+  .brand-track {
+    gap: 15px;
+  }
+
+  .brand-card {
+    min-width: 120px;
+    padding: 16px 20px;
+    font-size: 14px;
+  }
+}
+
+/* ============================= */
+/* Small Mobile (<=480px) */
+/* ============================= */
+@media (max-width: 480px) {
+  .trusted-section {
+    padding: 40px 3%;
+  }
+
+  .trusted-title {
+    font-size: 20px;
+    margin-bottom: 30px;
+  }
+
+  .brand-track {
+    gap: 10px;
+  }
+
+  .brand-card {
+    min-width: 100px;
+    padding: 12px 15px;
+    font-size: 12px;
+  }
 }

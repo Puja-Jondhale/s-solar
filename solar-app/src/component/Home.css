@@ -1,65 +1,130 @@
-body{
-font-family: 'Inter', sans-serif;
+body {
+  font-family: 'Inter', sans-serif;
 }
 
-.solar-section{
-width:100%;
-padding:100px 0;
-background:#f6efe7;
-display:flex;
-justify-content:center;
+.solar-section {
+  width: 100%;
+  padding: 100px 0;
+  background: #f6efe7;
+  display: flex;
+  justify-content: center;
 }
 
-.solar-container{
-width:1200px;
+.solar-container {
+  width: 1200px;
 }
 
-.solar-header{
-display:flex;
-justify-content:space-between;
-align-items:flex-start;
-margin-bottom:60px;
+.solar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 60px;
 }
 
-.solar-title h1{
-font-size:56px;
-font-weight:500;
-color:#1c1c1c;
-line-height:1.1;
+.solar-title h1 {
+  font-size: 56px;
+  font-weight: 500;
+  color: #1c1c1c;
+  line-height: 1.1;
 }
 
-.solar-desc{
-width:420px;
+.solar-desc {
+  width: 420px;
 }
 
-.solar-desc p{
-font-size:15px;
-color:#6b6b6b;
-line-height:1.7;
+.solar-desc p {
+  font-size: 15px;
+  color: #6b6b6b;
+  line-height: 1.7;
 }
 
-.line{
-width:100%;
-height:1px;
-background:#d9d2ca;
-margin-bottom:60px;
+.line {
+  width: 100%;
+  height: 1px;
+  background: #d9d2ca;
+  margin-bottom: 60px;
 }
 
-.solar-grid{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:60px 80px;
+.solar-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 60px 80px;
 }
 
-.solar-box h3{
-font-size:20px;
-font-weight:500;
-color:#2a2a2a;
-margin-bottom:10px;
+.solar-box h3 {
+  font-size: 20px;
+  font-weight: 500;
+  color: #2a2a2a;
+  margin-bottom: 10px;
 }
 
-.solar-box p{
-font-size:14px;
-color:#6b6b6b;
-line-height:1.7;
+.solar-box p {
+  font-size: 14px;
+  color: #6b6b6b;
+  line-height: 1.7;
+}
+
+/* -------------------- */
+/* BOTTOM-TO-UP ANIMATION */
+.animate-up {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+  transition: all 0.8s ease-out;
+}
+
+.solar-box, .solar-title, .solar-desc {
+  opacity: 0;
+  transform: translateY(50px);
+}
+
+/* -------------------- */
+/* MOBILE RESPONSIVE */
+@media (max-width: 900px) {
+  .solar-section {
+    padding: 60px 20px;
+  }
+
+  .solar-container {
+    width: 100%;
+    padding: 0 15px;
+  }
+
+  .solar-header {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 40px;
+  }
+
+  .solar-title h1 {
+    font-size: clamp(24px, 6vw, 36px);
+    line-height: 1.2;
+    margin-bottom: 20px;
+  }
+
+  .solar-desc {
+    width: 100%;
+  }
+
+  .solar-desc p {
+    font-size: clamp(12px, 3vw, 15px);
+    line-height: 1.5;
+  }
+
+  .line {
+    margin-bottom: 40px;
+  }
+
+  .solar-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .solar-box h3 {
+    font-size: clamp(16px, 4vw, 20px);
+  }
+
+  .solar-box p {
+    font-size: clamp(12px, 3.5vw, 14px);
+    line-height: 1.5;
+  }
 }
