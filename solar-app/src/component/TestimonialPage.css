@@ -23,6 +23,8 @@
   display:flex;
   gap:10px;
   margin-top:10px;
+  align-items: center;
+
 }
 
 .arrow{
@@ -34,7 +36,11 @@
   font-size:20px;
   border-radius:5px;
   transition:0.3s;
-  font-weight: bold;
+  font-weight:bold;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
 }
 
 .arrow:hover{

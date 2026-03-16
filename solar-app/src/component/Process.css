@@ -54,7 +54,7 @@
 
 .card{
   flex:1;
-  min-width:240px;
+  min-width:300px;
   height:260px;
 
   background:#f8f6f2;

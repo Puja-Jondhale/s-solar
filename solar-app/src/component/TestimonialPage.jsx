@@ -79,8 +79,8 @@ function TestimonialPage() {
         <h1 className="title">What Our Happy Customers Say</h1>
 
         <div className="arrows">
-          <button onClick={prevSlide} className="arrow">{"<<"}</button>
-          <button onClick={nextSlide} className="arrow">{">>"}</button>
+          <button onClick={prevSlide} className="arrow">{" << "}</button>
+          <button onClick={nextSlide} className="arrow">{" >> "}</button>
         </div>
 
       </div>
